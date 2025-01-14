@@ -18,7 +18,7 @@ You want to change the two numbers to anything you want for example 10 players. 
 
 Now just start it up and only 10 players or whatever you set it to are allowed to join!
 
-### The 2nd config file
+### Other Config File
 
 Now the other config file with the backend stuff is in the server folder and it's called **server.properties**. Shouldn't be too hard to find at all!
 
